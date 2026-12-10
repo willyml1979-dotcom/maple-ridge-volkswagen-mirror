@@ -1,20 +1,14 @@
 {
   "dealership": "Maple Ridge Volkswagen",
-  "generated_at": "2026-11-18T15:25:11",
-  "vehicle_count": 207,
+  "generated_at": "2026-12-10T04:09:32",
+  "vehicle_count": 219,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Audi A3 2006 for salein Maple Ridge",
-      "vin": "WAUNF78P46A129180",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7551cf3f6c17.html",
-      "condition": "used"
-    },
-    {
-      "name": "Chevrolet Cruze 2011 for salein Maple Ridge",
-      "vin": "1G1PF5S98B7197332",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/fe9638463c42.html",
+      "name": "Nissan Versa 2008 for salein Maple Ridge",
+      "vin": "3N1BC13E28L378660",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/06a508f6bd3b.html",
       "condition": "used"
     },
     {
@@ -24,33 +18,15 @@
       "condition": "used"
     },
     {
-      "name": "Toyota RAV4 2015 for salein Maple Ridge",
-      "vin": "2T3DFREV5FW253456",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/cc26e1caf64a.html",
+      "name": "Volkswagen Golf 2015 for salein Maple Ridge",
+      "vin": "3VW217AU5FM069639",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/f3ad49a50c68.html",
       "condition": "used"
     },
     {
-      "name": "MINI Cooper Hardtop 2016 for salein Maple Ridge",
-      "vin": "WMWXP5C52G2D14021",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/aa9e05dafb87.html",
-      "condition": "used"
-    },
-    {
-      "name": "Volkswagen Golf GTI 2016 for salein Maple Ridge",
-      "vin": "3VWYT7AU9GM022894",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/305e00d33e06.html",
-      "condition": "used"
-    },
-    {
-      "name": "Toyota RAV4 Hybrid 2017 for salein Maple Ridge",
-      "vin": "JTMRJREV5HD089713",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/cebccd3e485a.html",
-      "condition": "used"
-    },
-    {
-      "name": "Volkswagen Golf 2017 for salein Maple Ridge",
-      "vin": "3VW217AU7HM037360",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8640852a89ba.html",
+      "name": "Dodge Journey 2016 for salein Maple Ridge",
+      "vin": "3C4PDCCG7GT249339",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/9bf6abb493c8.html",
       "condition": "used"
     },
     {
@@ -72,9 +48,27 @@
       "condition": "used"
     },
     {
-      "name": "Volkswagen Tiguan 2018 for salein Maple Ridge",
-      "vin": "3VV2B7AX3JM153852",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8b0194aa41f8.html",
+      "name": "Jeep Wrangler 2019 for salein Maple Ridge",
+      "vin": "1C4HJXDGXKW589901",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/370aa8a971ce.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kia Niro PHEV 2019 for salein Maple Ridge",
+      "vin": "KNDCD3LD3K5314197",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/6571739439af.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tesla Model 3 2019 for salein Maple Ridge",
+      "vin": "5YJ3E1EA5KF414028",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ddd816386a90.html",
+      "condition": "used"
+    },
+    {
+      "name": "Toyota Corolla 2019 for salein Maple Ridge",
+      "vin": "2T1BURHE7KC128391",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/63e8737ede6e.html",
       "condition": "used"
     },
     {
@@ -84,9 +78,15 @@
       "condition": "used"
     },
     {
-      "name": "Volkswagen Jetta 2019 for salein Maple Ridge",
-      "vin": "3VWE57BU3KM265170",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/dbcb91e67557.html",
+      "name": "Toyota Yaris Hatchback 2019 for salein Maple Ridge",
+      "vin": "VNKKTUD39KA105149",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/74cce6bab444.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Golf GTI 2019 for salein Maple Ridge",
+      "vin": "3VW6T7AU5KM031978",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8e5053b1d8ef.html",
       "condition": "used"
     },
     {
@@ -120,6 +120,18 @@
       "condition": "used"
     },
     {
+      "name": "Kia Sedona 2020 for salein Maple Ridge",
+      "vin": "KNDMB5C12L6586330",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/693fec4e276d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Lexus UX 2020 for salein Maple Ridge",
+      "vin": "JTHP9JBH9L2033860",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/9f3b3c026dfc.html",
+      "condition": "used"
+    },
+    {
       "name": "RAM 1500 2020 for salein Maple Ridge",
       "vin": "1C6SRFLT6LN258853",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/3b9b55f3e8e7.html",
@@ -135,6 +147,12 @@
       "name": "Toyota Corolla 2020 for salein Maple Ridge",
       "vin": "5YFB4RBE0LP018969",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7b3c52e9231d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2020 for salein Maple Ridge",
+      "vin": "1V2NE2CA2LC230910",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8be6ba5b72bb.html",
       "condition": "used"
     },
     {
@@ -168,9 +186,21 @@
       "condition": "used"
     },
     {
+      "name": "Kia Soul 2021 for salein Maple Ridge",
+      "vin": "KNDJ33AU8M7764559",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ae1897c8b944.html",
+      "condition": "used"
+    },
+    {
       "name": "Mazda CX-30 2021 for salein Maple Ridge",
       "vin": "3MVDMBCL1MM224225",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7936bf199bbd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Nissan Sentra 2021 for salein Maple Ridge",
+      "vin": "3N1AB8DV3MY318406",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/54f86d014aa5.html",
       "condition": "used"
     },
     {
@@ -204,9 +234,15 @@
       "condition": "used"
     },
     {
-      "name": "Honda Accord Sedan 2022 for salein Maple Ridge",
-      "vin": "1HGCV1F98NA801286",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/77f01023312f.html",
+      "name": "Audi A4 2022 for salein Maple Ridge",
+      "vin": "WAUABAF43NN000211",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8177f3a9f51b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Hyundai Elantra 2022 for salein Maple Ridge",
+      "vin": "KMHLM4AG7NU242462",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/aa344ba797d1.html",
       "condition": "used"
     },
     {
@@ -216,21 +252,63 @@
       "condition": "used"
     },
     {
+      "name": "Hyundai Tucson 2022 for salein Maple Ridge",
+      "vin": "KM8JCCAE7NU106528",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/d55f7fa36b13.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kia Forte 2022 for salein Maple Ridge",
+      "vin": "3KPF44AC8NE470435",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/305204e6034b.html",
+      "condition": "used"
+    },
+    {
       "name": "Kia Sorento 2022 for salein Maple Ridge",
       "vin": "5XYRGDLC5NG096449",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/fdc3fe1bd3f0.html",
       "condition": "used"
     },
     {
-      "name": "Tesla Model 3 2022 for salein Maple Ridge",
-      "vin": "5YJ3E1EB3NF334014",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/26047290b8dd.html",
+      "name": "Tesla Model Y 2022 for salein Maple Ridge",
+      "vin": "7SAYGDEE5NF541258",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b5c61cc36210.html",
       "condition": "used"
     },
     {
-      "name": "Audi Q5 2023 for salein Maple Ridge",
-      "vin": "WA14AAFYXP2157805",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/62e56b64d9ee.html",
+      "name": "Toyota RAV4 2022 for salein Maple Ridge",
+      "vin": "2T3D1RFV0NW276266",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/aa248eac40c6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Atlas Cross Sport 2022 for salein Maple Ridge",
+      "vin": "1V2FE2CA9NC210211",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/1eed09561c86.html",
+      "condition": "used"
+    },
+    {
+      "name": "Acura MDX 2023 for salein Maple Ridge",
+      "vin": "5J8YE1H82PL801902",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/5cb81589c76d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chevrolet Bolt EUV 2023 for salein Maple Ridge",
+      "vin": "1G1FZ6S0XP4136261",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/2fb91422809a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ford F-150 2023 for salein Maple Ridge",
+      "vin": "1FTEW1EP3PKD09038",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8f9cea0e96b2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Honda Civic Sedan 2023 for salein Maple Ridge",
+      "vin": "2HGFE2F59PH100471",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7e02860a243f.html",
       "condition": "used"
     },
     {
@@ -258,9 +336,9 @@
       "condition": "used"
     },
     {
-      "name": "Kia EV6 2023 for salein Maple Ridge",
-      "vin": "KNDC5DLE1P5149575",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/c2489d83f702.html",
+      "name": "Hyundai Sonata Hybrid 2023 for salein Maple Ridge",
+      "vin": "KMHL34JJ7PA055175",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/29d572703e29.html",
       "condition": "used"
     },
     {
@@ -276,6 +354,18 @@
       "condition": "used"
     },
     {
+      "name": "Mitsubishi RVR 2023 for salein Maple Ridge",
+      "vin": "JA4AJVAW3PU605161",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/3afe659ceef2.html",
+      "condition": "used"
+    },
+    {
+      "name": "RAM 1500 2023 for salein Maple Ridge",
+      "vin": "1C6SRFJT1PN622220",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/d3b565f88f9a.html",
+      "condition": "used"
+    },
+    {
       "name": "Subaru Ascent 2023 for salein Maple Ridge",
       "vin": "4S4WMATD4P3412512",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b1a836e55899.html",
@@ -285,6 +375,12 @@
       "name": "Subaru Forester 2023 for salein Maple Ridge",
       "vin": "JF2SKEPC8PH445549",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/69a98c9bccfe.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen ID.4 2023 for salein Maple Ridge",
+      "vin": "1V2JNPE85PC052468",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/c7d1218cd7c1.html",
       "condition": "used"
     },
     {
@@ -300,15 +396,33 @@
       "condition": "used"
     },
     {
-      "name": "Mazda CX-30 2024 for salein Maple Ridge",
-      "vin": "3MVDMBDM9RM707007",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/109e8851e9e4.html",
+      "name": "Kia Niro 2024 for salein Maple Ridge",
+      "vin": "KNDCR3LEXR5188375",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/deaa098c50af.html",
+      "condition": "used"
+    },
+    {
+      "name": "Mitsubishi Mirage 2024 for salein Maple Ridge",
+      "vin": "ML32AUHJ9RH003779",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/1c5223374365.html",
+      "condition": "used"
+    },
+    {
+      "name": "Nissan LEAF 2024 for salein Maple Ridge",
+      "vin": "1N4CZ1CV0RC551062",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/81237ea01bba.html",
       "condition": "used"
     },
     {
       "name": "Nissan Sentra 2024 for salein Maple Ridge",
       "vin": "3N1AB8CV4RY319105",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/422333f29741.html",
+      "condition": "used"
+    },
+    {
+      "name": "Nissan Versa 2024 for salein Maple Ridge",
+      "vin": "3N1CN8EV3RL874217",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/cf9bbaa5e392.html",
       "condition": "used"
     },
     {
@@ -324,15 +438,27 @@
       "condition": "used"
     },
     {
+      "name": "Volkswagen Atlas Cross Sport 2024 for salein Maple Ridge",
+      "vin": "1V2FE2CA1RC250322",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/c8b3adf78929.html",
+      "condition": "used"
+    },
+    {
+      "name": "Volkswagen Golf GTI 2024 for salein Maple Ridge",
+      "vin": "WVWMA7CD7RW139042",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/cfba152d28f6.html",
+      "condition": "used"
+    },
+    {
       "name": "Volkswagen Tiguan 2024 for salein Maple Ridge",
       "vin": "3VVMB7AX3RM230062",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/679c691a53ba.html",
       "condition": "used"
     },
     {
-      "name": "Honda Civic Hatchback Hybrid 2025 for salein Maple Ridge",
-      "vin": "19XFL4H85SE400181",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/826a22d017ae.html",
+      "name": "Chevrolet Silverado 1500 2025 for salein Maple Ridge",
+      "vin": "3GCUKCED4SG238196",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/e8f4ae5c74f2.html",
       "condition": "used"
     },
     {
@@ -351,12 +477,6 @@
       "name": "Hyundai Santa Fe Hybrid 2025 for salein Maple Ridge",
       "vin": "KM8P3DG18SU127940",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/f157f4ae174c.html",
-      "condition": "used"
-    },
-    {
-      "name": "Hyundai Venue 2025 for salein Maple Ridge",
-      "vin": "KMHRC8A39SU387774",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/99f3fe195f83.html",
       "condition": "used"
     },
     {
@@ -414,6 +534,12 @@
       "condition": "used"
     },
     {
+      "name": "Toyota Corolla Hatchback 2025 for salein Maple Ridge",
+      "vin": "JTNK4MBE1S3251278",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/5806cad2a463.html",
+      "condition": "used"
+    },
+    {
       "name": "Toyota RAV4 2025 for salein Maple Ridge",
       "vin": "2T3R1RFV5SC558731",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/80578472df20.html",
@@ -423,12 +549,6 @@
       "name": "Volkswagen Atlas Cross Sport 2025 for salein Maple Ridge",
       "vin": "1V2BE2CA8SC214972",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8f5a70274097.html",
-      "condition": "used"
-    },
-    {
-      "name": "Volkswagen Jetta GLI 2025 for salein Maple Ridge",
-      "vin": "3VW2T7BU8SM092304",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8ec227c015ac.html",
       "condition": "used"
     },
     {
@@ -450,12 +570,6 @@
       "condition": "used"
     },
     {
-      "name": "Kia Sportage 2026 for salein Maple Ridge",
-      "vin": "KNDPUCDF9T7482479",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7dec358f9757.html",
-      "condition": "used"
-    },
-    {
       "name": "Volkswagen Atlas 2026 for salein Maple Ridge",
       "vin": "1V2BN2CA9TC552950",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/6f2d42db3fb1.html",
@@ -469,6 +583,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/9e03c3e23d6c.html",
       "condition": "used",
       "price": 35152.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2026 for salein Maple Ridge",
+      "vin": "3VVBR7RM6TM074409",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/22b590a09d0a.html",
+      "condition": "used",
+      "price": 37078.0,
       "price_currency": "CAD"
     },
     {
@@ -600,21 +722,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2006 Audi A3 w/Premium Pkgin Maple Ridge",
-      "vin": "WAUNF78P46A129180",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/65c9fe4b6bcd.html",
-      "year": 2006,
-      "make": "Audi",
-      "model": "A3",
-      "condition": "used"
-    },
-    {
-      "name": "2011 Chevrolet Cruze LT Turbo w/1SAin Maple Ridge",
-      "vin": "1G1PF5S98B7197332",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/dc3ee1724df5.html",
-      "year": 2011,
-      "make": "Chevrolet",
-      "model": "Cruze",
+      "name": "2008 Nissan Versa | Power Steering | Heated Mirrors | FWD | Remote Trunk Releasein Maple Ridge",
+      "vin": "3N1BC13E28L378660",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/4f86cf50b866.html",
+      "year": 2008,
+      "make": "Nissan",
+      "model": "Versa",
       "condition": "used"
     },
     {
@@ -627,39 +740,21 @@
       "condition": "used"
     },
     {
-      "name": "2015 Toyota RAV4 Limitedin Maple Ridge",
-      "vin": "2T3DFREV5FW253456",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/d2ff1c5c2931.html",
+      "name": "2015 Volkswagen Golf Trendline | Keyless Entry | Heated Seats | Power Steering | Stability Controlin Maple Ridge",
+      "vin": "3VW217AU5FM069639",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/00a51f3ab93a.html",
       "year": 2015,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used"
-    },
-    {
-      "name": "2016 MINI Cooper Hardtopin Maple Ridge",
-      "vin": "WMWXP5C52G2D14021",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/45be92ed1b0f.html",
-      "year": 2016,
-      "make": "MINI",
-      "model": "Cooper",
-      "condition": "used"
-    },
-    {
-      "name": "2016 Volkswagen Golf GTI | Backup Camera | Cruise Control | Bluetooth | Heated Seatsin Maple Ridge",
-      "vin": "3VWYT7AU9GM022894",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ebad04165cac.html",
-      "year": 2016,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "used"
-    },
-    {
-      "name": "2017 Volkswagen Golf Highline | Leather | Sunroof | No Accidents |in Maple Ridge",
-      "vin": "3VW217AU7HM037360",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/1e08dab36ae7.html",
-      "year": 2017,
       "make": "Volkswagen",
       "model": "Golf",
+      "condition": "used"
+    },
+    {
+      "name": "2016 Dodge Journey SXTin Maple Ridge",
+      "vin": "3C4PDCCG7GT249339",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/c906f9a16f3a.html",
+      "year": 2016,
+      "make": "Dodge",
+      "model": "Journey",
       "condition": "used"
     },
     {
@@ -681,21 +776,30 @@
       "condition": "used"
     },
     {
-      "name": "2018 Volkswagen Tiguan Comfortline | Backup Camera | Heated Seats | Bluetooth | Blind Spot Assistin Maple Ridge",
-      "vin": "3VV2B7AX3JM153852",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/fd01bd79b23f.html",
-      "year": 2018,
-      "make": "Volkswagen",
-      "model": "Tiguan",
+      "name": "2019 Kia Niro PHEV EX Premium | Backup Camera | Blind Spot Assist | Apple CarPlayin Maple Ridge",
+      "vin": "KNDCD3LD3K5314197",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/a73fda8d9786.html",
+      "year": 2019,
+      "make": "Kia",
+      "model": "Niro PHEV",
       "condition": "used"
     },
     {
-      "name": "2019 Volkswagen Jetta Highline | Backup Camera | Cruise Control | Heated Seats | Blind Spot Assistin Maple Ridge",
-      "vin": "3VWE57BU3KM265170",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/6ed91df89b6e.html",
+      "name": "2019 Toyota Corolla | Backup Camera | Adaptive Cruise Control | Stability Control | Bluetoothin Maple Ridge",
+      "vin": "2T1BURHE7KC128391",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b73a5bebbfdf.html",
       "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta",
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used"
+    },
+    {
+      "name": "2019 Toyota Yaris hatchback LE | Backup Camera | Lane Departure | Cruise Control | Heated Seatsin Maple Ridge",
+      "vin": "VNKKTUD39KA105149",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/be76c79e77aa.html",
+      "year": 2019,
+      "make": "Toyota",
+      "model": "Yaris hatchback LE",
       "condition": "used"
     },
     {
@@ -735,54 +839,12 @@
       "condition": "used"
     },
     {
-      "name": "2020 Kia Sedona ",
-      "vin": "KNDMB5C12L6586330",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/693fec4e276d.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sedona",
-      "condition": "used",
-      "price": 23738.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Lexus UX ",
-      "vin": "JTHP9JBH9L2033860",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/9f3b3c026dfc.html",
-      "year": 2020,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "used",
-      "price": 32748.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Toyota Corolla XSE | Adaptive Cruise Control | Backup Camera | Apple CarPlay | Blind Spot Assistin Maple Ridge",
       "vin": "5YFB4RBE0LP018969",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/711863843704.html",
       "year": 2020,
       "make": "Toyota",
       "model": "Corolla",
-      "condition": "used"
-    },
-    {
-      "name": "2020 Volkswagen Atlas Cross Sport ",
-      "vin": "1V2NE2CA2LC230910",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8be6ba5b72bb.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used",
-      "price": 30638.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Volkswagen Golf GTI | Cruise Control | Backup Camera | Smart Device Integration | Bluetoothin Maple Ridge",
-      "vin": "3VW6T7AU5LM004720",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ac621f5c634f.html",
-      "year": 2020,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
       "condition": "used"
     },
     {
@@ -804,17 +866,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Honda CR-V ",
-      "vin": "2HKRW2H83MH225694",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b105c5a40edb.html",
-      "year": 2021,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 33638.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Kia Seltos SX Turboin Maple Ridge",
       "vin": "KNDETCA22M7139137",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8a7333f77888.html",
@@ -833,17 +884,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Kia Soul ",
-      "vin": "KNDJ33AU8M7764559",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ae1897c8b944.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 19338.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Nissan Sentra SR | Cruise Control | Blind Spot Assist | Apple CarPlay | Keyless Entryin Maple Ridge",
       "vin": "3N1AB8DV3MY318406",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/db7bd1cf36cc.html",
@@ -851,17 +891,6 @@
       "make": "Nissan",
       "model": "Sentra",
       "condition": "used"
-    },
-    {
-      "name": "2021 Nissan Sentra ",
-      "vin": "3N1AB8DV3MY318406",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/54f86d014aa5.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "used",
-      "price": 20638.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2021 Volkswagen Jetta Highline | Backup Camera | Bluetooth | Keyless Entry | Heated Seatsin Maple Ridge",
@@ -873,12 +902,12 @@
       "condition": "used"
     },
     {
-      "name": "2021 Volkswagen Jetta GLI | Backup Camera | Apple CarPlay | Keyless Entry | Heated Seatsin Maple Ridge",
-      "vin": "3VW6T7BU4MM033190",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b7949ccb7339.html",
+      "name": "2021 Volkswagen Jetta Highlinein Maple Ridge",
+      "vin": "3VWE57BU8MM072662",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/3eb8ce05098f.html",
       "year": 2021,
       "make": "Volkswagen",
-      "model": "Jetta GLI",
+      "model": "Jetta",
       "condition": "used"
     },
     {
@@ -891,26 +920,40 @@
       "condition": "used"
     },
     {
-      "name": "2022 Hyundai Tucson ",
-      "vin": "KM8JCCAE7NU106528",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/d55f7fa36b13.html",
-      "year": 2022,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "used",
-      "price": 29438.0,
-      "price_currency": "CAD"
+      "name": "2021 Volkswagen Tiguan Highline | Backup Camera | Cross-Traffic Alert | Leather Seats | Remote Startin Maple Ridge",
+      "vin": "3VV4B7AX2MM072273",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/b733190a9d97.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
     },
     {
-      "name": "2023 Acura MDX ",
-      "vin": "5J8YE1H82PL801902",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/5cb81589c76d.html",
+      "name": "2022 Hyundai Elantra Preferred | Blind Spot Assist | Apple CarPlay | Lane Departure | Backup Camerain Maple Ridge",
+      "vin": "KMHLM4AG7NU242462",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/f43ef3b6f34d.html",
+      "year": 2022,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used"
+    },
+    {
+      "name": "2022 Kia Forte GT Limited | Lane Departure | Blind Spot Assist | Backup Camera | Heated Seatsin Maple Ridge",
+      "vin": "3KPF44AC8NE470435",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/428797e834c7.html",
+      "year": 2022,
+      "make": "Kia",
+      "model": "Forte",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Ford F-150 XLin Maple Ridge",
+      "vin": "1FTEW1EP3PKD09038",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/7a84dc5e1643.html",
       "year": 2023,
-      "make": "Acura",
-      "model": "MDX",
-      "condition": "used",
-      "price": 47748.0,
-      "price_currency": "CAD"
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used"
     },
     {
       "name": "2023 Hyundai Elantra Preferred | Cruise Control | Backup Camera | Cross-Traffic Alert | Keyless Entryin Maple Ridge",
@@ -940,12 +983,21 @@
       "condition": "used"
     },
     {
-      "name": "2024 Mazda CX-30 GTin Maple Ridge",
-      "vin": "3MVDMBDM9RM707007",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/2f40dc84b628.html",
+      "name": "2023 Mitsubishi RVR SE | Backup Camera | Blind Spot Assist | Keyless Entry | Apple CarPlayin Maple Ridge",
+      "vin": "JA4AJVAW3PU605161",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/1d988391151f.html",
+      "year": 2023,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Mitsubishi Mirage ESin Maple Ridge",
+      "vin": "ML32AUHJ9RH003779",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/ece9b9edb514.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-30",
+      "make": "Mitsubishi",
+      "model": "Mirage",
       "condition": "used"
     },
     {
@@ -958,12 +1010,12 @@
       "condition": "used"
     },
     {
-      "name": "2025 Hyundai Venue Preferred | Apple CarPlay | Heated Seats | Keyless Entry | Backup Camerain Maple Ridge",
-      "vin": "KMHRC8A39SU387774",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/4f33b5f405a5.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Venue",
+      "name": "2024 Nissan Versa SV | Backup Camera | Cruise Control | Apple CarPlay | Blind Spot Monitorin Maple Ridge",
+      "vin": "3N1CN8EV3RL874217",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/f739e17daaa2.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Versa",
       "condition": "used"
     },
     {
@@ -982,24 +1034,6 @@
       "year": 2025,
       "make": "Nissan",
       "model": "Sentra",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Volkswagen Jetta GLI Autobahnin Maple Ridge",
-      "vin": "3VW2T7BU8SM092304",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/a68ccef19259.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Jetta GLI",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Taos Comfortline Black Editionin Maple Ridge",
-      "vin": "3VV2C7B23TM023461",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/2624c81138df.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
       "condition": "used"
     },
     {
