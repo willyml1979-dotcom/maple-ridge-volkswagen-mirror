@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Volkswagen",
-  "generated_at": "2026-12-10T04:09:32",
-  "vehicle_count": 219,
+  "generated_at": "2026-12-10T04:12:58",
+  "vehicle_count": 221,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1091,17 +1091,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Volkswagen Golf GTI Autobahn | Backup Camera | Lane Departure | Heated Seats | Bluetoothin Maple Ridge",
-      "vin": "WVWNE7CDXTW257649",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/3c70710dd04e.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "new",
-      "price": 42928.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Volkswagen Golf GTI Autobahn | Backup Camera | Adaptive Cruise Control | Apple CarPlay | Bluetoothin Maple Ridge",
       "vin": "WVWNE7CD4TW266458",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/d864682ae950.html",
@@ -1110,17 +1099,6 @@
       "model": "Golf GTI",
       "condition": "new",
       "price": 42928.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Golf GTI Autobahn | Backup Camera | Blind Spot Assist | Lane Departure | Apple CarPlayin Maple Ridge",
-      "vin": "WVWNE7CD7TW258158",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/b9ff44ac6ec0.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Golf GTI",
-      "condition": "new",
-      "price": 43428.0,
       "price_currency": "CAD"
     },
     {
@@ -1138,17 +1116,6 @@
       "name": "New 2026 Volkswagen Jetta Trendline | Backup Camera | Blind Spot Assist | Bluetooth | Cruise Controlin Maple Ridge",
       "vin": "3VWCW7BU0TM066681",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/59b1f554b955.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "new",
-      "price": 27928.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Volkswagen Jetta Trendline | Cruise Control | Bluetooth | Blind Spot Assist | Heated Seatsin Maple Ridge",
-      "vin": "3VWCW7BUXTM066946",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/98e0b65daec5.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Jetta",
@@ -1296,7 +1263,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "new",
-      "price": 32652.0,
+      "price": 33152.0,
       "price_currency": "CAD"
     },
     {
@@ -1551,6 +1518,17 @@
       "condition": "new"
     },
     {
+      "name": "New 2027 Volkswagen Jetta Comfortline | Cross-Traffic Alert | Backup Camera | Blind Spot Assist | Remote Startin Maple Ridge",
+      "vin": "3VWSW7BU1VM023952",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/df66e46e77fd.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "new",
+      "price": 34878.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Jetta GLI Autobahn 2.0 l TSI 7 Speed Auto. FWD | Apple CarPlay | Safety Alert System |in Maple Ridge",
       "vin": "3VW2M7BU9VM007164",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/3da0ea7a501f.html",
@@ -1664,6 +1642,28 @@
       "condition": "new"
     },
     {
+      "name": "New 2027 Volkswagen Taos Comfortline Black Editionin Maple Ridge",
+      "vin": "3VV2D7B20VM031548",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/f8f16aa15152.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41952.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline | Remote Start | Backup Camera | Apple CarPlay | Cross-Traffic Alertin Maple Ridge",
+      "vin": "3VVVD7B24VM034062",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/23333a2bf66a.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 41078.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Volkswagen Tiguan Trendline | Backup Camera | Apple CarPlay | Lane Departure | Blind Spot Assistin Maple Ridge",
       "vin": "3VVBR7RM4VM000828",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/1e508228d6f4.html",
@@ -1742,6 +1742,28 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Comfortline | Backup Camera | Heated Seats | Apple CarPlay | Blind Spot Assistin Maple Ridge",
+      "vin": "3VVER7RM7VM012257",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/d2e122323eea.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 44378.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Trendline | Lane Departure | Backup Camera | Remote Start | Heated Seatsin Maple Ridge",
+      "vin": "3VVBR7RMXVM015642",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/a3a46330328e.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 40878.0,
+      "price_currency": "CAD"
     }
   ]
 }
