@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Volkswagen",
-  "generated_at": "2026-12-10T04:12:58",
-  "vehicle_count": 221,
+  "generated_at": "2026-12-11T01:13:32",
+  "vehicle_count": 222,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -229,7 +229,7 @@
     },
     {
       "name": "Volkswagen Tiguan 2021 for salein Maple Ridge",
-      "vin": "3VV4B7AX3MM056289",
+      "vin": "3VV4B7AX2MM072273",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/f2f2ff683567.html",
       "condition": "used"
     },
@@ -531,6 +531,12 @@
       "name": "Nissan Sentra 2025 for salein Maple Ridge",
       "vin": "3N1AB8CV8SY297986",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/a868c6694064.html",
+      "condition": "used"
+    },
+    {
+      "name": "Toyota Corolla 2025 for salein Maple Ridge",
+      "vin": "JTDBCMFE7SJ046139",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8fb50799ee4f.html",
       "condition": "used"
     },
     {
@@ -866,7 +872,7 @@
       "condition": "used"
     },
     {
-      "name": "2021 Kia Seltos SX Turboin Maple Ridge",
+      "name": "2021 Kia Seltos SX Turbo | Remote Start | Backup Camera | Apple CarPlay | Lane Departurein Maple Ridge",
       "vin": "KNDETCA22M7139137",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/used/8a7333f77888.html",
       "year": 2021,
