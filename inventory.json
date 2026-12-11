@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Volkswagen",
-  "generated_at": "2026-12-11T01:13:32",
-  "vehicle_count": 222,
+  "generated_at": "2026-12-11T01:18:50",
+  "vehicle_count": 223,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1467,7 +1467,7 @@
       "make": "Volkswagen",
       "model": "Jetta",
       "condition": "new",
-      "price": 34828.0,
+      "price": 34328.0,
       "price_currency": "CAD"
     },
     {
@@ -1748,6 +1748,17 @@
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "new"
+    },
+    {
+      "name": "New 2027 Volkswagen Tiguan Comfortline | Backup Camera | Apple CarPlay | Lane Departure | Blind Spot Assistin Maple Ridge",
+      "vin": "3VVER7RM4VM018274",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-volkswagen-mirror/new/e31371761047.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "new",
+      "price": 44478.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New 2027 Volkswagen Tiguan Comfortline | Backup Camera | Heated Seats | Apple CarPlay | Blind Spot Assistin Maple Ridge",
